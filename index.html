@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>𝘊𝘢𝘥𝘢𝘴𝘵𝘳𝘰 𝘥𝘦 𝘗𝘳𝘰𝘥𝘶𝘵𝘰𝘴</title>
+    <!-- Linha que conecta o HTML ao arquivo CSS separado -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>
+            𝒱𝒾𝒸𝓉𝑜𝓇𝒾𝒶'𝓈  𝒯𝑒𝒸𝒽𝓃𝑜𝓁𝑜𝑔𝓎
+        </h2>
+        <nav><a style="color: antiquewhite;" href="#cadastro">Formulário</a> | <a style="color: antiquewhite;" href="#tabela">Produtos</a></nav>
+    </header>
+
+    <main>
+        <section="cadastro">
+            <h3>𝘊𝘢𝘥𝘢𝘴𝘵𝘳𝘰 𝘥𝘦 𝘗𝘳𝘰𝘥𝘶𝘵𝘰𝘴</h3>
+            <form action="#" method="POST">
+                <fieldset>
+                    <legend>𝖣𝖺𝖽𝗈𝗌</legend>
+                    <div class="campo"><label for="nome">𝙽𝚘𝚖𝚎:</label><input type="text" id="nome" required></div>
+                    <div class="campo">
+                        <label for="categoria">𝙲𝚊𝚝𝚎𝚐𝚘𝚛𝚒𝚊:</label>
+                        <select id="categoria" required>
+                            <option value="Eletrônicos">Eletrônicos</option>
+                            <option value="Escritório">Escritório</option>
+                        </select>
+                    </div>
+                    <div class="campo"><label for="qtd">𝖰𝗎𝖺𝗇𝗍𝗂𝖽𝖺𝖽𝖾:</label><input type="number" id="qtd" required></div>
+                    <div class="campo"><label for="val">𝖵𝖺𝗅𝗈𝗋 𝖱$:</label><input type="number" id="val" step="0.01" required></div>
+                    <div class="campo"><label for="data">𝖣𝖺𝗍𝖺:</label><input type="date" id="data" required></div>
+                    <div class="campo">
+                        <label>Disponível?</label>
+                        <input type="radio" name="disp" value="Sim" checked> Sim
+                        <input type="radio" name="disp" value="Não"> Não
+                    </div>
+                    <div class="campo"><label for="desc">Descrição:</label><textarea id="desc" rows="3"></textarea></div>
+                    <div class="campo"><input type="checkbox" id="termos" required> <label style="display:inline;" for="termos">Aceito os termos</label></div>
+                    <button type="submit">Cadastrar</button><button type="reset">Limpar</button>
+                </fieldset>
+            </form>
+        </section>
+
+        <section id="tabela">
+            <h3>Produtos Cadastrados</h3>
+            <table>
+                <thead>
+                    <tr><th>Nome</th><th>Categoria</th><th>Qtd</th><th>Valor</th><th>Data</th><th>Disp.</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td><article>Mouse</article></td><td>Eletrônicos</td><td>10</td><td>50,00</td><td>10/05/2026</td><td>Sim</td></tr>
+                    <tr><td><article>Teclado</article></td><td>Eletrônicos</td><td>5</td><td>120,00</td><td>11/05/2026</td><td>Sim</td></tr>
+                    <tr><td><article>Monitor</article></td><td>Eletrônicos</td><td>2</td><td>800,00</td><td>12/05/2026</td><td>Sim</td></tr>
+                    <tr><td><article>Cadeira</article></td><td>Escritório</td><td>4</td><td>600,00</td><td>13/05/2026</td><td>Sim</td></tr>
+                    <tr><td><article>Mesa</article></td><td>Escritório</td><td>3</td><td>450,00</td><td>14/05/2026</td><td>Sim</td></tr>
+                    <tr><td><article>Fone</article></td><td>Eletrônicos</td><td>15</td><td>90,00</td><td>15/05/2026</td><td>Sim</td></tr>
+                    <tr><td><article>Webcam</article></td><td>Eletrônicos</td><td>6</td><td>250,00</td><td>16/05/2026</td><td>Sim</td></tr>
+                    <tr><td><article>Gabinete</article></td><td>Eletrônicos</td><td>8</td><td>350,00</td><td>17/05/2026</td><td>Sim</td></tr>
+                    <tr><td><article>Caneta</article></td><td>Escritório</td><td>50</td><td>2,00</td><td>18/05/2026</td><td>Sim</td></tr>
+                    <tr><td><article>Papel A4</article></td><td>Escritório</td><td>20</td><td>25,00</td><td>19/05/2026</td><td>Sim</td></tr>
+                </tbody>
+                <tfoot>
+                    <tr><td colspan="2">Total</td><td colspan="4">118 itens</td></tr>
+                </tfoot>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>Aluno: <strong>Victoria Ferreira Beckenkamp</strong> | Turma: <strong>Front-End 2°C Integral</strong> | Curso: <strong>Desenvolvimento de Sistemas</strong> | Ano: <strong>2026</strong></p>
+    </footer>
+
+</body>
+</html>

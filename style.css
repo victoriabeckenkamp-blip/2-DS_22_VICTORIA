@@ -1,0 +1,43 @@
+body { 
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; 
+    margin: 20px; 
+    background: #b341a5; 
+}
+header, main, footer, section { 
+    background: rgb(216, 118, 195); 
+    padding: 15px; 
+    margin-bottom: 15px; 
+    border-radius: 5px; 
+}
+.campo { 
+    margin-bottom: 10px; 
+}
+label { 
+    display: block; 
+    font-weight: bold; 
+}
+input, select, textarea { 
+    width: 100%; 
+    padding: 5px; 
+}
+input[type="radio"], input[type="checkbox"] { 
+    width: auto; 
+}
+table { 
+    width: 100%; 
+    border-collapse: collapse; 
+    margin-top: 10px; 
+}
+th, td { 
+    border: 1px solid #7d1a73; 
+    padding: 8px; 
+    text-align: left; 
+}
+th { 
+    background: #b6126f; 
+}
+button { 
+    padding: 8px 15px; 
+    margin-right: 5px; 
+    cursor: pointer; 
+}
